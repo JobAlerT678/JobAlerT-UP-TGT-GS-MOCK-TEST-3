@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UP TGT 2026 General Studies (GS) Extreme Mock Test Set-2 - JobAlerT</title>
+<style>
+  :root {
+    --primary: #1e3a8a;
+    --primary-light: #2563eb;
+    --accent: #b91c1c;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #cbd5e1;
+    --green: #15803d;
+    --red: #dc2626;
+    --purple: #6d28d9;
+    --amber: #b45309;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Roboto, 'Noto Sans Devanagari', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+  }
+  .container { max-width: 1150px; margin: 0 auto; padding: 16px; }
+  
+  /* Header */
+  .brand-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #fff;
+    padding: 16px 22px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 12px rgba(15,23,42,0.15);
+  }
+  .brand-title h1 { font-size: 1.25rem; font-weight: 700; letter-spacing: 0.3px; }
+  .brand-title p { font-size: 0.85rem; color: #cbd5e1; }
+  .brand-badge {
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.28);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  /* Start Screen */
+  .start-card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 28px;
+    max-width: 680px;
+    margin: 24px auto;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    border-top: 5px solid var(--primary);
+  }
+  .start-card h2 { color: var(--primary); margin-bottom: 8px; font-size: 1.35rem; }
+  .inst-list { margin: 16px 0 22px 20px; color: var(--muted); font-size: 0.94rem; }
+  .inst-list li { margin-bottom: 7px; }
+  .input-group { margin-bottom: 20px; }
+  .input-group label { display: block; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+  .input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+  }
+  .input-group input:focus { border-color: var(--primary-light); }
+  .btn {
+    display: inline-block;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.96rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .btn-primary { background: var(--primary); color: #fff; width: 100%; font-size: 1.05rem; padding: 13px; }
+  .btn-primary:hover { background: var(--primary-light); }
+
+  /* Exam Layout */
+  .exam-top-bar {
+    background: var(--card);
+    padding: 12px 18px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+    border: 1px solid var(--border);
+  }
+  .timer-box {
+    background: #fef2f2;
+    color: var(--accent);
+    border: 1.5px solid #fecaca;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 1.05rem;
+  }
+  .exam-grid {
+    display: grid;
+    grid-template-columns: 1fr 290px;
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 860px) {
+    .exam-grid { grid-template-columns: 1fr; }
+  }
+
+  .q-card {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 22px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .q-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .q-num-badge {
+    background: var(--primary);
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.9rem;
+  }
+  .q-tag {
+    background: #e0e7ff;
+    color: #1e3a8a;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  .q-text-hi { font-size: 1.03rem; font-weight: 600; color: #0f172a; margin-bottom: 6px; white-space: pre-line; }
+  .q-text-en { font-size: 0.95rem; color: #334155; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px dashed #cbd5e1; white-space: pre-line; }
+
+  /* Side-by-Side Match Table */
+  .match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 16px 0;
+    font-size: 0.9rem;
+  }
+  .match-table th {
+    background: #1e3a8a;
+    color: #fff;
+    padding: 8px 10px;
+    text-align: left;
+    border: 1px solid #1e3a8a;
+  }
+  .match-table td {
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    vertical-align: top;
+    width: 50%;
+  }
+  .match-table tr:nth-child(even) { background: #f8fafc; }
+
+  /* Options */
+  .options-list { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+  .opt-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 14px;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.15s;
+    background: #fff;
+  }
+  .opt-label:hover { border-color: var(--primary-light); background: #eff6ff; }
+  .opt-label.selected { border-color: var(--primary); background: #dbeafe; font-weight: 600; }
+  .opt-label input { margin-top: 4px; accent-color: var(--primary); }
+
+  .nav-actions {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+  .btn-sec { background: #e2e8f0; color: #1e293b; }
+  .btn-sec:hover { background: #cbd5e1; }
+  .btn-review { background: #ede9fe; color: var(--purple); border: 1px solid #c4b5fd; }
+  .btn-clear { background: #fee2e2; color: var(--red); }
+  .btn-next { background: var(--primary-light); color: #fff; }
+  .btn-submit { background: var(--green); color: #fff; width: 100%; margin-top: 14px; }
+
+  /* Palette */
+  .palette-card {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 16px;
+    border: 1px solid var(--border);
+  }
+  .palette-card h3 { font-size: 0.98rem; margin-bottom: 10px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 7px;
+    margin-bottom: 14px;
+  }
+  .p-btn {
+    padding: 8px 0;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    background: #f8fafc;
+    font-weight: 700;
+    font-size: 0.86rem;
+    cursor: pointer;
+    text-align: center;
+  }
+  .p-btn.current { outline: 2.5px solid #0f172a; }
+  .p-btn.answered { background: var(--green); color: #fff; border-color: var(--green); }
+  .p-btn.not-answered { background: var(--red); color: #fff; border-color: var(--red); }
+  .p-btn.marked { background: var(--purple); color: #fff; border-color: var(--purple); }
+  .legend { font-size: 0.78rem; color: var(--muted); display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+
+  /* Result Screen */
+  .result-card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 24px;
+    border: 1px solid var(--border);
+    position: relative;
+  }
+  .result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .stat-box {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px;
+    text-align: center;
+  }
+  .stat-box .val { font-size: 1.45rem; font-weight: 800; color: var(--primary); }
+  .stat-box .lbl { font-size: 0.8rem; color: var(--muted); font-weight: 600; margin-top: 3px; }
+  .stat-box.highlight-pct { background: #eff6ff; border: 2px solid #2563eb; }
+  .stat-box.highlight-pct .val { color: #1d4ed8; }
+
+  .review-item {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 14px;
+    background: #fff;
+    page-break-inside: avoid;
+  }
+  .review-item.correct-box { border-left: 5px solid var(--green); }
+  .review-item.wrong-box { border-left: 5px solid var(--red); }
+  .review-item.skip-box { border-left: 5px solid #94a3b8; }
+  .exp-box {
+    margin-top: 10px;
+    padding: 10px 12px;
+    background: #f8fafc;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    color: #1e293b;
+    border-left: 3px solid var(--primary);
+  }
+
+  /* Watermark for Screen & PDF Print */
+  .print-watermark {
+    display: none;
+  }
+  @media print {
+    body { background: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .no-print { display: none !important; }
+    .container { max-width: 100%; padding: 0; }
+    .result-card { border: none; box-shadow: none; padding: 10px; }
+    .print-watermark {
+      display: block !important;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-45deg);
+      font-size: 64px;
+      font-weight: 900;
+      color: rgba(30, 58, 138, 0.25);
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 9999;
+      letter-spacing: 3px;
+    }
+  }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="print-watermark">JobAlerT (@JobAlerT678)</div>
+
+<div class="container">
+  <div class="brand-header">
+    <div class="brand-title">
+      <h1>UP TGT 2026 — General Studies (सामान्य ज्ञान) Extreme Mock Test (Set-2)</h1>
+      <p>Official 2026 Syllabus | 30 Questions • 90 Marks • +3 / -1 Negative Marking</p>
+    </div>
+    <div class="brand-badge">JobAlerT (@JobAlerT678)</div>
+  </div>
+
+  <!-- START SCREEN -->
+  <div id="startScreen" class="start-card">
+    <h2>परीक्षा निर्देश / Test Instructions (UP TGT 2026 GS — Set-2)</h2>
+    <ul class="inst-list">
+      <li><strong>कुल प्रश्न (Total Questions):</strong> 30 (Unit-1 Current Affairs: 12, Unit-2 History/Polity/Eco/Geo: 11, Unit-3 Science/Health/ICT: 7)</li>
+      <li><strong>प्रश्नों का स्वरूप (Mixed Pattern):</strong> 5 One-Liner, 10 (4-Statement), 5 (5-Statement), एवं 10 Side-by-Side Match the Following प्रश्न (पूर्णतः मिश्रित एवं अन-रिपीटेड प्रश्न बैंक)।</li>
+      <li><strong>अंकन योजना (Marking Scheme):</strong> प्रत्येक सही उत्तर के लिए <strong>+3 अंक</strong> तथा प्रत्येक गलत उत्तर के लिए <strong>-1 अंक</strong> (1/3 ऋणात्मक अंकन)।</li>
+      <li><strong>समयावधि (Duration):</strong> 30 मिनट (Countdown Timer समाप्त होते ही परीक्षा स्वतः सबमिट हो जाएगी)।</li>
+    </ul>
+    <div class="input-group">
+      <label for="candidateName">अभ्यर्थी का पूरा नाम दर्ज करें / Enter Candidate Full Name:</label>
+      <input type="text" id="candidateName" placeholder="उदाहरण: प्रिया सिंह / Priya Singh" autocomplete="off">
+    </div>
+    <button class="btn btn-primary" onclick="startTest()">मॉक टेस्ट प्रारंभ करें / Start Mock Test</button>
+  </div>
+
+  <!-- EXAM SCREEN -->
+  <div id="examScreen" class="hidden">
+    <div class="exam-top-bar">
+      <div><strong>अभ्यर्थी / Candidate:</strong> <span id="displayCandidateName"></span></div>
+      <div class="timer-box">⏱ शेष समय / Time Left: <span id="timerDisplay">30:00</span></div>
+    </div>
+
+    <div class="exam-grid">
+      <div class="q-card">
+        <div class="q-meta">
+          <span class="q-num-badge" id="qNumberBadge">प्रश्न / Question 1 / 30</span>
+          <span class="q-tag" id="qTopicTag">Unit 1: Current Affairs</span>
+        </div>
+
+        <div id="qContentArea"></div>
+
+        <div class="options-list" id="optionsContainer"></div>
+
+        <div class="nav-actions">
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-sec" onclick="prevQuestion()">← पिछला / Prev</button>
+            <button class="btn btn-review" onclick="toggleReview()">चिह्नित करें / Mark Review</button>
+            <button class="btn btn-clear" onclick="clearResponse()">उत्तर हटाएं / Clear</button>
+          </div>
+          <button class="btn btn-next" onclick="nextQuestion()">सहेजें और अगला / Save & Next →</button>
+        </div>
+      </div>
+
+      <div class="palette-card">
+        <h3>प्रश्न पैलेट / Question Palette</h3>
+        <div class="palette-grid" id="paletteGrid"></div>
+        <div class="legend">
+          <span><i class="dot" style="background:var(--green)"></i> उत्तरित (Answered)</span>
+          <span><i class="dot" style="background:var(--red)"></i> अनुत्तरित (Not Ans)</span>
+          <span><i class="dot" style="background:var(--purple)"></i> समीक्षा (Marked)</span>
+          <span><i class="dot" style="background:#f8fafc;border:1px solid #cbd5e1"></i> शेष (Not Visited)</span>
+        </div>
+        <button class="btn btn-submit" onclick="confirmSubmit()">परीक्षा सबमिट करें / Submit Test</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULT SCREEN -->
+  <div id="resultScreen" class="result-card hidden">
+    <div class="result-header">
+      <div>
+        <h2 style="color:var(--primary);">UP TGT 2026 GS (Set-2) — स्कोरकार्ड एवं विश्लेषण</h2>
+        <p style="font-size:0.92rem; color:var(--muted);">
+          <strong>अभ्यर्थी (Candidate):</strong> <span id="resName"></span> | 
+          <strong>दिनांक (Date):</strong> <span id="resDate"></span> | 
+          <strong>स्रोत:</strong> JobAlerT (@JobAlerT678)
+        </p>
+      </div>
+      <button class="btn btn-next no-print" onclick="window.print()">🖨️ Print / Save Result PDF</button>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="val" id="resScore">0 / 90</div>
+        <div class="lbl">कुल प्राप्तांक (Total Marks)</div>
+      </div>
+      <div class="stat-box highlight-pct">
+        <div class="val" id="resPercentile">0.00%</div>
+        <div class="lbl">अनुमानित पर्सेंटाइल (Expected Percentile)</div>
+      </div>
+      <div class="stat-box">
+        <div class="val" style="color:var(--green);" id="resCorrect">0</div>
+        <div class="lbl">सही उत्तर (+3)</div>
+      </div>
+      <div class="stat-box">
+        <div class="val" style="color:var(--red);" id="resWrong">0</div>
+        <div class="lbl">गलत उत्तर (-1)</div>
+      </div>
+      <div class="stat-box">
+        <div class="val" style="color:var(--muted);" id="resSkipped">0</div>
+        <div class="lbl">अनुत्तरित (Skipped)</div>
+      </div>
+      <div class="stat-box">
+        <div class="val" id="resAccuracy">0.00%</div>
+        <div class="lbl">सटीकता (Accuracy)</div>
+      </div>
+    </div>
+
+    <h3 style="margin-bottom:14px; color:var(--primary); border-bottom:1px solid var(--border); padding-bottom:6px;">
+      विस्तृत प्रश्न-वार समीक्षा एवं व्याख्या / Detailed Question-wise Review & Explanations
+    </h3>
+    <div id="reviewContainer"></div>
+  </div>
+</div>
+
+<script>
+const questions = [
+  // Q1: 5-Statement (Unit 1 - Current Affairs: Nobel Prizes 2026 in Science)
+  {
+    id: 1,
+    unit: "Unit 1: Current Affairs (Science & Nobel 2026)",
+    type: "5-Statement",
+    hi: "नोबेल पुरस्कार 2026 (विज्ञान श्रेणियों) के विजेताओं एवं उनकी खोजों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. चिकित्सा (Physiology or Medicine) का नोबेल पुरस्कार 2026 कार्ल डीसेरोथ, पीटर हेगमैन और जॉर्ज नागेल को प्रकाश-संवेदनशील आयन चैनलों तथा 'ऑप्टोजेनेटिक्स' (Optogenetics) की खोज हेतु प्रदान किया गया।\n2. रसायन विज्ञान (Chemistry) का नोबेल पुरस्कार 2026 हेनरी बी. कागन (फ्रांस) और केंसो सोई (जापान) को असममित कार्बनिक संश्लेषण में गैर-रेखीय प्रभाव एवं ऑटोकैटलिसिस की खोज के लिए दिया गया।\n3. 'ऑप्टोजेनेटिक्स' में नीले प्रकाश (Blue light) का उपयोग करके आनुवंशिक रूप से संशोधित तंत्रिका कोशिकाओं (Neurons) को नियंत्रित किया जाता है, जिसमें 'चैनलरोडोप्सिन-2' प्रोटीन की प्रमुख भूमिका होती है।\n4. वर्ष 2026 का रसायन विज्ञान नोबेल पुरस्कार CRISPR-Cas9 जीन एडिटिंग के उन्नत संस्करण के लिए प्रदान किया गया है।\n5. चिकित्सा नोबेल पुरस्कार 2026 के तहत प्रत्येक पुरस्कार श्रेणी की राशि 12 मिलियन स्वीडिश क्रोनर निर्धारित की गई थी।\n\nउपर्युक्त में से कितने कथन सही हैं?",
+    en: "Consider the following statements regarding the 2026 Nobel Prize laureates in Science categories and their discoveries:\n1. The 2026 Nobel Prize in Physiology or Medicine was awarded to Karl Deisseroth, Peter Hegemann, and Georg Nagel for discoveries concerning light-gated ion channels and 'optogenetics'.\n2. The 2026 Nobel Prize in Chemistry was awarded to Henri B. Kagan (France) and Kenso Soai (Japan) for discovering non-linear effects and autocatalysis in asymmetric organic synthesis.\n3. In optogenetics, blue light is used to control genetically modified neurons, utilizing the algal protein 'channelrhodopsin-2'.\n4. The 2026 Nobel Prize in Chemistry was awarded for an advanced version of CRISPR-Cas9 gene editing.\n5. The prize amount for the 2026 Nobel Prize in Physiology or Medicine was set at 12 million Swedish kronor.\n\nHow many of the statements given above are correct?",
+    options: [
+      "केवल चार कथन / Only four statements",
+      "केवल दो कथन / Only two statements",
+      "केवल तीन कथन / Only three statements",
+      "सभी पाँचों कथन / All five statements"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2, 3 और 5 पूर्णतः सत्य हैं। कथन 4 असत्य है क्योंकि रसायन विज्ञान का नोबेल पुरस्कार 2026 हेनरी बी. कागन और केंसो सोई को असममित कार्बनिक संश्लेषण (Asymmetric organic synthesis) में ऑटोकैटलिसिस और अणुओं की 'हैंडेडनेस' (Chirality) को नियंत्रित करने की खोज के लिए दिया गया है।"
+  },
+
+  // Q2: Match the Following (Unit 2 - History: Socio-Religious Reform & Peasant Movements)
+  {
+    id: 2,
+    unit: "Unit 2: Indian History & National Movement",
+    type: "Match",
+    hi: "19वीं एवं 20वीं शताब्दी के प्रमुख किसान/जनजातीय आंदोलनों (सूची-I) को उनके नेतृत्वकर्ता एवं क्षेत्र (सूची-II) से सुमेलित कीजिए:",
+    en: "Match the major peasant and tribal movements of the 19th and 20th centuries (List-I) with their leaders and regions (List-II):",
+    list1Header: "सूची-I (आंदोलन / Movement)",
+    list2Header: "सूची-II (नेतृत्व एवं क्षेत्र / Leader & Region)",
+    rows: [
+      ["A. एका आंदोलन (Eka Movement, 1921-22)", "1. कुंवरजी मेहता एवं कल्याणजी मेहता (सूरत, गुजरात)"],
+      ["B. बारदोली सत्याग्रह (Bardoli Satyagraha, 1928)", "2. मदारी पासी (हरदोई, बहराइच व सीतापुर, अवध)"],
+      ["C. रम्पा विद्रोह (Rampa Rebellion, 1922-24)", "3. दिगंबर बिस्वास एवं विष्णु बिस्वास (नदिया, बंगाल)"],
+      ["D. नील विद्रोह (Indigo Revolt, 1859-60)", "4. अल्लूरी सीताराम राजू (गोदावरी एजेंसी, आंध्र)"]
+    ],
+    options: [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    ans: 0,
+    exp: "सही मिलान: एका आंदोलन (1921-22) — मदारी पासी के नेतृत्व में अवध क्षेत्र में; बारदोली सत्याग्रह (1928) — प्रारंभिक संगठन कुंवरजी एवं कल्याणजी मेहता द्वारा तथा नेतृत्व सरदार वल्लभभाई पटेल द्वारा; रम्पा विद्रोह — अल्लूरी सीताराम राजू; नील विद्रोह — दिगंबर व विष्णु बिस्वास।"
+  },
+
+  // Q3: 4-Statement (Unit 1 - Current Affairs: UP Budget 2026-27 Macro Figures)
+  {
+    id: 3,
+    unit: "Unit 1: Current Affairs (UP Economy & Budget)",
+    type: "4-Statement",
+    hi: "11 फरवरी 2026 को वित्त मंत्री सुरेश कुमार खन्ना द्वारा प्रस्तुत उत्तर प्रदेश बजट 2026-27 के समष्टिगत (Macro) आंकड़ों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. वित्तीय वर्ष 2026-27 के लिए कुल बजट आकार ₹9,12,696.35 करोड़ प्रस्तावित किया गया है, जो पिछले वर्ष के बजट से लगभग 12.2% से 12.9% अधिक है।\n2. पूंजीगत व्यय (Capital Expenditure) कुल परिव्यय का लगभग 19.5% (लगभग ₹1.78 लाख करोड़) निर्धारित किया गया है।\n3. 16वें वित्त आयोग की सिफारिशों के अनुरूप राजकोषीय घाटे (Fiscal Deficit) की सीमा सकल राज्य घरेलू उत्पाद (GSDP) के 3% तक रखी गई है।\n4. वर्ष 2026-27 में राज्य का ऋण-से-जीएसडीपी अनुपात (Debt-to-GSDP Ratio) बढ़ाकर 35.5% करने का लक्ष्य रखा गया है।\n\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+    en: "Consider the following statements regarding the macro figures of the Uttar Pradesh Budget 2026-27 presented by Finance Minister Suresh Kumar Khanna on 11 February 2026:\n1. The total budget size for FY 2026-27 is proposed at ₹9,12,696.35 crore, an increase of about 12.2%–12.9% over the previous year's budget.\n2. Capital Expenditure is pegged at around 19.5% of the total outlay (~₹1.78 lakh crore).\n3. Aligned with the 16th Finance Commission recommendations, the fiscal deficit cap is maintained at 3% of GSDP.\n4. The state aims to increase its Debt-to-GSDP ratio to 35.5% in FY 2026-27.\n\nWhich of the statements given above are correct?",
+    options: [
+      "केवल 1, 2 और 3 / 1, 2 and 3 only",
+      "केवल 2 और 4 / 2 and 4 only",
+      "केवल 1 और 3 / 1 and 3 only",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2 और 3 पूर्णतः सत्य हैं। कथन 4 असत्य है क्योंकि उत्तर प्रदेश बजट 2026-27 में राजकोषीय अनुशासन के तहत ऋण-से-जीएसडीपी अनुपात (Debt-to-GSDP) को घटाकर लगभग 23.1% तक लाने का लक्ष्य निर्धारित किया गया है।"
+  },
+
+  // Q4: One-Liner (Unit 3 - General Science: Vitamins & Deficiency)
+  {
+    id: 4,
+    unit: "Unit 3: General Science & Human Health",
+    type: "One-Liner",
+    hi: "मनुष्यों में किस विटामिन की कमी से 'पेलाग्रा' (Pellagra) रोग होता है, जिसे चिकित्सकीय रूप से '4-D सिंड्रोम' (Dermatitis, Diarrhoea, Dementia, Death) के रूप में जाना जाता है?",
+    en: "Deficiency of which vitamin in humans causes 'Pellagra', clinically characterized as the '4-D Syndrome' (Dermatitis, Diarrhoea, Dementia, Death)?",
+    options: [
+      "नियासिन (विटामिन B3) / Niacin (Vitamin B3)",
+      "राइबोफ्लेविन (विटामिन B2) / Riboflavin (Vitamin B2)",
+      "थायमिन (विटामिन B1) / Thiamine (Vitamin B1)",
+      "बायोटिन (विटामिन B7) / Biotin (Vitamin B7)"
+    ],
+    ans: 0,
+    exp: "विटामिन B3 (नियासिन या निकोटिनिक अम्ल) की कमी से पेलाग्रा होता है। मुख्यतः मक्का (Maize) आधारित आहार लेने वाले लोगों में यह रोग अधिक देखा जाता है क्योंकि मक्के में उपस्थित नियासिन आबद्ध (Bound) रूप में होता है और ट्रिप्टोफैन की मात्रा कम होती है।"
+  },
+
+  // Q5: Match the Following (Unit 1 - Current Affairs: Padma Bhushan 2026)
+  {
+    id: 5,
+    unit: "Unit 1: Current Affairs (National Honours 2026)",
+    type: "Match",
+    hi: "पद्म भूषण पुरस्कार 2026 के प्रमुख विजेताओं (सूची-I) को उनके संबंधित क्षेत्र एवं राज्य (सूची-II) से सुमेलित कीजिए:",
+    en: "Match the prominent recipients of Padma Bhushan 2026 (List-I) with their respective fields and states (List-II):",
+    list1Header: "सूची-I (पद्म भूषण 2026 विजेता)",
+    list2Header: "सूची-II (क्षेत्र एवं राज्य / Field & State)",
+    rows: [
+      ["A. पीयूष पांडे (मरणोपरांत)", "1. सार्वजनिक मामले (Public Affairs) — झारखंड"],
+      ["B. शिबू सोरेन (मरणोपरांत)", "2. कला / विज्ञापन (Art) — महाराष्ट्र"],
+      ["C. अलका याग्निक", "3. सार्वजनिक मामले (Public Affairs) — दिल्ली"],
+      ["D. विजय कुमार मल्होत्रा (मरणोपरांत)", "4. कला / पार्श्व गायन (Art) — महाराष्ट्र"]
+    ],
+    options: [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    ans: 0,
+    exp: "सही मिलान (पद्म भूषण 2026): पीयूष पांडे (मरणोपरांत) — कला (महाराष्ट्र); शिबू सोरेन (मरणोपरांत) — सार्वजनिक मामले (झारखंड); अलका याग्निक — कला (महाराष्ट्र); वी. के. मल्होत्रा (मरणोपरांत) — सार्वजनिक मामले (दिल्ली)।"
+  },
+
+  // Q6: 4-Statement (Unit 2 - Indian Polity: Education Acts & Commissions)
+  {
+    id: 6,
+    unit: "Unit 2: Indian Polity & Education Acts",
+    type: "4-Statement",
+    hi: "निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार अधिनियम, 2009 (RTE Act, 2009) के वैधानिक प्रावधानों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह अधिनियम 1 अप्रैल 2010 से संपूर्ण भारत (तत्कालीन जम्मू-कश्मीर राज्य को छोड़कर) में लागू हुआ।\n2. अधिनियम की धारा 12(1)(c) के तहत गैर-सहायता प्राप्त निजी विद्यालयों को प्रवेश स्तर की कक्षा में कम-से-कम 25% सीटें कमजोर वर्ग और वंचित समूह के बच्चों के लिए आरक्षित रखनी अनिवार्य हैं।\n3. प्राथमिक स्तर (कक्षा 1 से 5) पर 200 से अधिक छात्र नामांकन होने पर छात्र-शिक्षक अनुपात (PTR) 40:1 से अधिक नहीं होना चाहिए।\n4. अधिनियम के अनुसार विद्यालय प्रबंधन समिति (SMC) में कम-से-कम 75% सदस्य माता-पिता या संरक्षक होने चाहिए, जिनमें से 50% महिलाएँ होंगी।\n\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+    en: "Consider the following statements regarding the statutory provisions of the Right of Children to Free and Compulsory Education Act, 2009 (RTE Act, 2009):\n1. The Act came into force on 1 April 2010 across India (excluding the then State of Jammu & Kashmir).\n2. Under Section 12(1)(c) of the Act, unaided private schools must reserve at least 25% of entry-level seats for children belonging to weaker sections and disadvantaged groups.\n3. At the primary level (Classes I–V), where admitted children exceed 200, the Pupil-Teacher Ratio (PTR) shall not exceed 40:1.\n4. According to the Act, at least 75% of members in the School Management Committee (SMC) must be parents or guardians, of whom 50% shall be women.\n\nWhich of the statements given above are correct?",
+    options: [
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4",
+      "केवल 1, 2 और 3 / 1, 2 and 3 only",
+      "केवल 2 और 4 / 2 and 4 only",
+      "केवल 1 और 3 / 1 and 3 only"
+    ],
+    ans: 0,
+    exp: "सभी चारों कथन पूर्णतः सत्य हैं। RTE अधिनियम 2009 की धारा 12(1)(c) में 25% आरक्षण, धारा 21 में SMC (75% अभिभावक व 50% महिला प्रतिनिधित्व), तथा अनुसूची में 200+ छात्रों पर अधिकतम 40:1 PTR (प्रधानाध्यापक को छोड़कर) का स्पष्ट प्रावधान है।"
+  },
+
+  // Q7: 4-Statement (Unit 1 - Current Affairs: ISRO 2026 Milestones)
+  {
+    id: 7,
+    unit: "Unit 1: Current Affairs (Space & Science 2026)",
+    type: "4-Statement",
+    hi: "वर्ष 2026 में भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) की प्रमुख वैज्ञानिक उपलब्धियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 3 नवंबर 2026 को इसरो ने आदित्य-L1 (Aditya-L1) के विजिबल एमिशन लाइन कोरोनाग्राफ (VELC) के अवलोकनों से यह महत्वपूर्ण खोज की कि सूर्य के समीप कोरोनल मास इजेक्शन (CME) का विस्तार सभी दिशाओं में समान न होकर विषम (Asymmetric) होता है।\n2. 10 अप्रैल 2026 को गगनयान मिशन के तहत द्वितीय एकीकृत एयर ड्रॉप टेस्ट (IADT-02) सफलतापूर्वक संपन्न हुआ, जिसमें लगभग 5.7 टन के सिमुलेटेड क्रू मॉड्यूल को भारतीय वायुसेना के चिनूक हेलीकॉप्टर से गिराया गया।\n3. नासा-इसरो सिंथेटिक अपर्चर रडार (NISAR) उपग्रह में S-बैंड रडार का निर्माण नासा (NASA) द्वारा तथा L-बैंड रडार का निर्माण इसरो (ISRO) द्वारा किया गया है।\n4. स्पैडेक्स (SpaDeX) मिशन ने अंतरिक्ष में दो उपग्रहों की स्वायत्त डॉकिंग, अनडॉकिंग और विद्युत शक्ति हस्तांतरण (Power Transfer) का सफल प्रदर्शन किया।\n\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+    en: "Consider the following statements regarding major scientific achievements of ISRO in 2026:\n1. On 3 November 2026, using observations from Aditya-L1's Visible Emission Line Coronagraph (VELC), ISRO reported that coronal mass ejections (CMEs) near the Sun expand unevenly and asymmetrically rather than uniformly in all directions.\n2. On 10 April 2026, the Second Integrated Air Drop Test (IADT-02) for the Gaganyaan mission was successfully conducted by dropping a ~5.7-tonne simulated crew module from an IAF Chinook helicopter.\n3. In the NISAR satellite, the S-band radar was developed by NASA while the L-band radar was developed by ISRO.\n4. The SpaDeX mission successfully demonstrated autonomous docking, undocking, and power transfer between two satellites in orbit.\n\nWhich of the statements given above are correct?",
+    options: [
+      "केवल 1, 2 और 4 / 1, 2 and 4 only",
+      "केवल 1 और 3 / 1 and 3 only",
+      "केवल 2, 3 और 4 / 2, 3 and 4 only",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2 और 4 सही हैं। कथन 3 असत्य है क्योंकि NISAR उपग्रह में L-बैंड रडार का विकास नासा (NASA) द्वारा तथा S-बैंड रडार का विकास इसरो (ISRO) द्वारा किया गया है।"
+  },
+
+  // Q8: Match the Following (Unit 3 - ICT & Cyber Security)
+  {
+    id: 8,
+    unit: "Unit 3: ICT & Computing Architecture",
+    type: "Match",
+    hi: "कंप्यूटर मेमोरी, बस आर्किटेक्चर एवं डेटा निरूपण से संबंधित अवधारणाओं (सूची-I) को उनकी विशेषताओं (सूची-II) से सुमेलित कीजिए:",
+    en: "Match the concepts related to computer memory, bus architecture, and data representation (List-I) with their characteristics (List-II):",
+    list1Header: "सूची-I (तकनीकी पद / Term)",
+    list2Header: "सूची-II (विशेषता / Characteristic)",
+    rows: [
+      ["A. यूनिकोड (UTF-8)", "1. एकदिशीय (Unidirectional) बस जो CPU से मेमोरी या I/O पोर्ट तक स्थान-निर्देश ले जाती है"],
+      ["B. एड्रेस बस (Address Bus)", "2. परिवर्ती-चौड़ाई (1 से 4 बाइट) एन्कोडिंग जो विश्व की लगभग सभी लिपियों को दर्शाती है"],
+      ["C. ईईपीरोम (EEPROM)", "3. विद्युत संकेतों (Electrical signals) द्वारा बाइट-स्तर पर मिटाई व पुनः प्रोग्राम की जाने वाली ROM"],
+      ["D. रजिस्टर (CPU Register)", "4. प्रोसेसर चिप के भीतर स्थित सबसे तीव्र व सबसे छोटी अस्थायी मेमोरी इकाई"]
+    ],
+    options: [
+      "A-2, B-1, C-3, D-4",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-3, C-1, D-4",
+      "A-4, B-1, C-3, D-2"
+    ],
+    ans: 0,
+    exp: "सही मिलान: UTF-8 — 1 से 4 बाइट की परिवर्ती एन्कोडिंग (ASCII के साथ बैकवर्ड-कम्पैटिबल); Address Bus — एकदिशीय (Unidirectional) जबकि Data Bus द्विदिशीय (Bidirectional) होती है; EEPROM — विद्युत द्वारा मिटाई जाने वाली ROM (Flash memory का आधार); CPU Register — सर्वाधिक तीव्र मेमोरी।"
+  },
+
+  // Q9: 5-Statement (Unit 1 - Current Affairs: Winter Olympics 2026)
+  {
+    id: 9,
+    unit: "Unit 1: Current Affairs (International Sports 2026)",
+    type: "5-Statement",
+    hi: "मिलान-कोर्टिना शीतकालीन ओलंपिक 2026 (Milano Cortina 2026 Winter Olympics) के संदर्भ में निम्नलिखित कथनों का परीक्षण कीजिए:\n1. 6 से 22 फरवरी 2026 तक इटली के मिलान और कोर्टिना डी'एम्पेज़ो में आयोजित इन खेलों में 'स्की माउंटेनियरिंग' (Ski Mountaineering) ने ओलंपिक पदार्पण किया।\n2. नॉर्वे ने 18 स्वर्ण सहित कुल 41 पदक जीतकर पदक तालिका में प्रथम स्थान हासिल किया, जो शीतकालीन ओलंपिक इतिहास में किसी भी देश द्वारा जीते गए सर्वाधिक कुल पदकों का रिकॉर्ड है।\n3. संयुक्त राज्य अमेरिका (12 स्वर्ण, 33 कुल पदक) दूसरे स्थान पर और नीदरलैंड (10 स्वर्ण, 20 कुल पदक) तीसरे स्थान पर रहा।\n4. भारत के दो पुरुष खिलाड़ियों — अल्पाइन स्कीयर आरिफ खान और क्रॉस-कंट्री स्कीयर स्टैनज़िन लुंडुप — ने इन खेलों में भाग लिया।\n5. उद्घाटन समारोह में भारत के ध्वजवाहक स्टैनज़िन लुंडुप थे, जबकि समापन समारोह में आरिफ खान ध्वजवाहक रहे।\n\nउपर्युक्त में से कितने कथन सही हैं?",
+    en: "Examine the following statements regarding the Milano Cortina 2026 Winter Olympics:\n1. Held from 6 to 22 February 2026 in Milan and Cortina d'Ampezzo, Italy, 'Ski Mountaineering' made its Olympic debut.\n2. Norway topped the medal table with 41 total medals (18 Gold), setting an all-time record for the most total medals won by a nation at a single Winter Olympics.\n3. The United States (12 Gold, 33 total) finished second, and the Netherlands (10 Gold, 20 total) finished third.\n4. Two Indian male athletes — alpine skier Arif Khan and cross-country skier Stanzin Lundup — competed in the Games.\n5. Stanzin Lundup was India's opening ceremony flag-bearer, while Arif Khan was the closing ceremony flag-bearer.\n\nHow many of the statements given above are correct?",
+    options: [
+      "केवल चार कथन / Only four statements",
+      "केवल तीन कथन / Only three statements",
+      "सभी पाँचों कथन / All five statements",
+      "केवल दो कथन / Only two statements"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2, 3 और 4 पूर्णतः सत्य हैं। कथन 5 असत्य है क्योंकि इसके विपरीत उद्घाटन समारोह में अल्पाइन स्कीयर आरिफ खान भारत के ध्वजवाहक थे, जबकि समापन समारोह में स्टैनज़िन लुंडुप ने ध्वज संभाला।"
+  },
+
+  // Q10: One-Liner (Unit 2 - Geography of India & UP)
+  {
+    id: 10,
+    unit: "Unit 2: Indian & UP Geography",
+    type: "One-Liner",
+    hi: "उत्तर प्रदेश का कौन-सा जिला चार राज्यों — मध्य प्रदेश, छत्तीसगढ़, झारखंड और बिहार — की सीमाओं को स्पर्श करने वाला भारत का एकमात्र जिला है?",
+    en: "Which district of Uttar Pradesh is the only district in India to share its borders with four states — Madhya Pradesh, Chhattisgarh, Jharkhand, and Bihar?",
+    options: [
+      "सोनभद्र / Sonbhadra",
+      "चंदौली / Chandauli",
+      "ललितपुर / Lalitpur",
+      "मिर्ज़ापुर / Mirzapur"
+    ],
+    ans: 0,
+    exp: "उत्तर प्रदेश का दक्षिण-पूर्वी जिला 'सोनभद्र' भारत का एकमात्र ऐसा जिला है जिसकी सीमाएँ चार राज्यों (मध्य प्रदेश, छत्तीसगढ़, झारखंड और बिहार) को स्पर्श करती हैं। वहीं 'ललितपुर' तीन ओर से मध्य प्रदेश से घिरा हुआ है।"
+  },
+
+  // Q11: 4-Statement (Unit 1 - Current Affairs: 72nd National Film Awards 2026)
+  {
+    id: 11,
+    unit: "Unit 1: Current Affairs (National Film Awards 2026)",
+    type: "4-Statement",
+    hi: "सितंबर 2026 में प्रदान किए गए 72वें राष्ट्रीय फिल्म पुरस्कारों (72nd National Film Awards, वर्ष 2024 की फिल्मों हेतु) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. सर्वश्रेष्ठ फीचर फिल्म (Best Feature Film) का पुरस्कार हिंदी फिल्म 'आर्टिकल 370' (निर्देशक: आदित्य सुहास जांभले) को प्रदान किया गया।\n2. सर्वश्रेष्ठ अभिनेता (मुख्य भूमिका) का पुरस्कार संयुक्त रूप से ममूटी ('ब्रह्मयुगम') और कार्तिक आर्यन ('चंदू चैंपियन') को दिया गया।\n3. सर्वश्रेष्ठ अभिनेत्री (मुख्य भूमिका) का पुरस्कार यामी गौतम को फिल्म 'आर्टिकल 370' के लिए प्रदान किया गया।\n4. सर्वश्रेष्ठ निर्देशक (Best Direction) का पुरस्कार तेलुगु फिल्म 'कल्कि 2898 एडी' के लिए नाग अश्विन को प्रदान किया गया।\n\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+    en: "Consider the following statements regarding the 72nd National Film Awards (for films certified in 2024), presented in September 2026:\n1. The award for Best Feature Film was conferred on the Hindi film 'Article 370' (directed by Aditya Suhas Jambhale).\n2. The Best Actor in a Leading Role award was shared jointly by Mammootty ('Bramayugam') and Kartik Aaryan ('Chandu Champion').\n3. The Best Actress in a Leading Role award was won by Yami Gautam for 'Article 370'.\n4. The Best Direction award was given to Nag Ashwin for the Telugu film 'Kalki 2898 AD'.\n\nWhich of the statements given above are correct?",
+    options: [
+      "केवल 1, 2 और 3 / 1, 2 and 3 only",
+      "केवल 1 और 4 / 1 and 4 only",
+      "केवल 2 और 3 / 2 and 3 only",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2 और 3 सही हैं। कथन 4 असत्य है क्योंकि 72वें राष्ट्रीय फिल्म पुरस्कारों में सर्वश्रेष्ठ निर्देशन (Best Direction) का पुरस्कार तमिल फिल्म 'अमरण' (Amaran) के लिए राजकुमार पेरियासामी को मिला, जबकि 'कल्कि 2898 एडी' को 'सर्वश्रेष्ठ लोकप्रिय फिल्म' (Best Popular Film Providing Wholesome Entertainment) चुना गया।"
+  },
+
+  // Q12: Match the Following (Unit 2 - Indian Economy & Monetary Policy)
+  {
+    id: 12,
+    unit: "Unit 2: Indian Economy",
+    type: "Match",
+    hi: "भारतीय मौद्रिक नीति एवं बैंकिंग शब्दावलियों (सूची-I) को उनके सटीक आर्थिक अर्थ (सूची-II) से सुमेलित कीजिए:",
+    en: "Match the Indian monetary policy and banking terms (List-I) with their accurate economic meanings (List-II):",
+    list1Header: "सूची-I (मौद्रिक अवधारणा)",
+    list2Header: "सूची-II (आर्थिक परिभाषा)",
+    rows: [
+      ["A. स्थायी जमा सुविधा (SDF)", "1. वाणिज्यिक बैंकों को अपनी निवल मांग और मीयादी देयताओं (NDTL) का एक अंश तरल संपत्तियों में रखना"],
+      ["B. वैधानिक तरलता अनुपात (SLR)", "2. बिना किसी सरकारी प्रतिभूति (Collateral) के RBI द्वारा बैंकों से अतिरिक्त तरलता अवशोषित करने का उपकरण"],
+      ["C. सीमांत स्थायी सुविधा (MSF)", "3. रिजर्व बैंक द्वारा सरकारी प्रतिभूतियों के क्रय-विक्रय के माध्यम से मुद्रा आपूर्ति का समायोजन"],
+      ["D. खुले बाजार की क्रियाएँ (OMO)", "4. अंतर-बैंक तरलता समाप्त होने पर बैंकों द्वारा RBI से ओवरनाइट आपातकालीन उधार लेने की दर"]
+    ],
+    options: [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-1, C-2, D-3"
+    ],
+    ans: 0,
+    exp: "सही मिलान: SDF (Standing Deposit Facility, 2022 में प्रारंभ) — बिना संपार्श्विक (Collateral) तरलता अवशोषण; SLR — बैंकों के पास स्वयं रखे जाने वाले तरल अनुपात (नकद, स्वर्ण, अनुमोदित प्रतिभूतियाँ); MSF — दंडात्मक ओवरनाइट उधार दर; OMO — G-Secs की खरीद-बिक्री।"
+  },
+
+  // Q13: 4-Statement (Unit 3 - Environment & Biodiversity Acts)
+  {
+    id: 13,
+    unit: "Unit 3: Science, Technology & Environment",
+    type: "4-Statement",
+    hi: "पर्यावरण संरक्षण एवं जैव विविधता से संबंधित अंतरराष्ट्रीय अभिसमयों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'नागोया प्रोटोकॉल' (Nagoya Protocol, 2010) जैविक विविधता अभिसमय (CBD) के अंतर्गत आनुवंशिक संसाधनों तक पहुँच और लाभ के उचित एवं न्यायसंगत साझाकरण (ABS) से संबंधित है।\n2. 'कार्टाजेना प्रोटोकॉल' (Cartagena Protocol, 2000) आधुनिक जैव प्रौद्योगिकी से उत्पन्न जीवित परिवर्तित जीवों (LMOs) के सुरक्षित अंतरण, संचालन और उपयोग को विनियमित करता है।\n3. 'किगाली संशोधन' (Kigali Amendment, 2016) मॉन्ट्रियल प्रोटोकॉल का हिस्सा है जिसका उद्देश्य चरणबद्ध तरीके से हाइड्रोफ्लोरोकार्बन (HFCs) के उत्पादन और उपभोग को कम करना है।\n4. 'रॉटरडैम अभिसमय' (Rotterdam Convention) मुख्यतः अंतरिक्ष मलबे (Space Debris) के निवारण हेतु बाध्यकारी संधि है।\n\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+    en: "Consider the following statements regarding international conventions on environmental conservation and biodiversity:\n1. The 'Nagoya Protocol' (2010) under the Convention on Biological Diversity (CBD) deals with Access to Genetic Resources and the Fair and Equitable Sharing of Benefits (ABS).\n2. The 'Cartagena Protocol' (2000) regulates the safe transfer, handling, and use of Living Modified Organisms (LMOs) resulting from modern biotechnology.\n3. The 'Kigali Amendment' (2016) to the Montreal Protocol aims to phase down the production and consumption of Hydrofluorocarbons (HFCs).\n4. The 'Rotterdam Convention' is primarily a binding treaty for mitigating space debris.\n\nWhich of the statements given above are correct?",
+    options: [
+      "केवल 1, 2 और 3 / 1, 2 and 3 only",
+      "केवल 1 और 4 / 1 and 4 only",
+      "केवल 2 और 3 / 2 and 3 only",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2 और 3 पूर्णतः सही हैं। कथन 4 असत्य है क्योंकि 'रॉटरडैम अभिसमय' (1998) अंतरराष्ट्रीय व्यापार में कुछ खतरनाक रसायनों और कीटनाशकों के लिए पूर्व सूचित सहमति (Prior Informed Consent - PIC) प्रक्रिया से संबंधित है।"
+  },
+
+  // Q14: 5-Statement (Unit 1 - Current Affairs: Global Indices & Reports 2026)
+  {
+    id: 14,
+    unit: "Unit 1: Current Affairs (Global Indices 2026)",
+    type: "5-Statement",
+    hi: "मई 2026 में रिपोर्टर्स विदाउट बॉर्डर्स (RSF) द्वारा जारी 'विश्व प्रेस स्वतंत्रता सूचकांक 2026' (World Press Freedom Index 2026) के संदर्भ में निम्नलिखित कथनों का मूल्यांकन कीजिए:\n1. इस सूचकांक में कुल 180 देशों और क्षेत्रों का मूल्यांकन किया गया, जिसमें भारत 157वें स्थान पर रहा।\n2. वर्ष 2025 की रैंकिंग (151वाँ स्थान) की तुलना में भारत की रैंकिंग में 6 स्थानों की गिरावट दर्ज की गई है।\n3. सूचकांक में मूल्यांकित सभी 180 देशों का औसत स्कोर पिछले 25 वर्षों के अपने सबसे निचले स्तर पर पहुँच गया है।\n4. भारत को इस रिपोर्ट में 'अत्यंत गंभीर' (Very Serious) स्थिति वाली श्रेणी में वर्गीकृत किया गया है।\n5. इस सूचकांक में भारत की रैंकिंग 2025 की तुलना में 10 स्थान सुधरकर 141वें स्थान पर पहुँच गई है।\n\nउपर्युक्त में से कितने कथन सही हैं?",
+    en: "Evaluate the following statements regarding the 'World Press Freedom Index 2026' released by Reporters Without Borders (RSF) in May 2026:\n1. Out of 180 countries and territories evaluated in the index, India was ranked 157th.\n2. Compared to its 2025 ranking (151st), India slipped by 6 places.\n3. The average score of all 180 countries and territories in the index dropped to its lowest level in 25 years.\n4. India was classified under the 'Very Serious' category in this report.\n5. India's ranking improved by 10 places from 2025 to reach the 141st spot.\n\nHow many of the statements given above are correct?",
+    options: [
+      "केवल चार कथन / Only four statements",
+      "केवल तीन कथन / Only three statements",
+      "केवल दो कथन / Only two statements",
+      "केवल एक कथन / Only one statement"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2, 3 और 4 पूर्णतः सत्य हैं। कथन 5 असत्य है क्योंकि भारत की रैंकिंग में सुधार नहीं हुआ बल्कि 2025 के 151वें स्थान से 6 स्थान फिसलकर 2026 में 157वें स्थान पर पहुँच गई।"
+  },
+
+  // Q15: Match the Following (Unit 2 - Ancient & Medieval Indian Literature & Art)
+  {
+    id: 15,
+    unit: "Unit 2: Indian History & Culture",
+    type: "Match",
+    hi: "प्राचीन एवं मध्यकालीन भारतीय साहित्यिक कृतियों (सूची-I) को उनके रचनाकारों एवं विषय-वस्तु (सूची-II) से सुमेलित कीजिए:",
+    en: "Match the Ancient and Medieval Indian literary works (List-I) with their authors and subject matter (List-II):",
+    list1Header: "सूची-I (साहित्यिक कृति / Work)",
+    list2Header: "सूची-II (रचनाकार / विषय)",
+    rows: [
+      ["A. लीलावती (Lilavati)", "1. हलायुध — पिंगल के छंदशास्त्र पर टीका"],
+      ["B. मृतसंजीवनी (Mritasanjivani)", "2. भास्कराचार्य द्वितीय — अंकगणित एवं ज्यामिति ग्रंथ"],
+      ["C. मुंतखब-उत-तवारीख", "3. अमीर खुसरो — अलाउद्दीन खिलजी की विजयों का विवरण"],
+      ["D. खज़ाइन-उल-फुतूह", "4. अब्दुल कादिर बदायूनी — अकबर की धार्मिक नीतियों का आलोचनात्मक इतिहास"]
+    ],
+    options: [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    ans: 0,
+    exp: "सही मिलान: लीलावती — भास्कराचार्य II (सिद्धांत शिरोमणि का प्रथम भाग); मृतसंजीवनी — हलायुध (10वीं शताब्दी); मुंतखब-उत-तवारीख — अब्दुल कादिर बदायूनी; खज़ाइन-उल-फुतूह — अमीर खुसरो।"
+  },
+
+  // Q16: One-Liner (Unit 1 - Current Affairs: UP State Development 2026)
+  {
+    id: 16,
+    unit: "Unit 1: Current Affairs (UP Infrastructure 2026)",
+    type: "One-Liner",
+    hi: "उत्तर प्रदेश बजट 2026-27 में गोरखपुर से सहारनपुर को जोड़ने वाले किस हाई-स्पीड गलियारे के निर्माण हेतु ₹34,000 करोड़ का प्रावधान प्रस्तावित किया गया है?",
+    en: "In the Uttar Pradesh Budget 2026-27, an allocation of ₹34,000 crore has been proposed for constructing which high-speed corridor connecting Gorakhpur to Saharanpur?",
+    options: [
+      "नॉर्थईस्ट कॉरिडोर / Northeast Corridor",
+      "तराई ग्रीनफील्ड एक्सप्रेसवे / Terai Greenfield Expressway",
+      "पूर्वांचल-पश्चिमांचल लिंक कॉरिडोर / Purvanchal-Pashchimanchal Link Corridor",
+      "विंध्य-हिमालय औद्योगिक गलियारा / Vindhya-Himalaya Industrial Corridor"
+    ],
+    ans: 0,
+    exp: "उत्तर प्रदेश बजट 2026-27 में बुनियादी ढाँचे के अंतर्गत गोरखपुर से सहारनपुर को जोड़ने वाले 'नॉर्थईस्ट कॉरिडोर' (Northeast Corridor) के लिए ₹34,000 करोड़ आवंटित किए गए हैं, साथ ही जेवर अंतरराष्ट्रीय हवाई अड्डे को पाँच रनवे तक विस्तारित करने की घोषणा की गई है।"
+  },
+
+  // Q17: 4-Statement (Unit 3 - Human Health: Blood & Immunity)
+  {
+    id: 17,
+    unit: "Unit 3: Human Health & Physiology",
+    type: "4-Statement",
+    hi: "मानव रक्त स्कंदन (Blood Clotting) एवं प्रतिरक्षा प्रणाली के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. यकृत (Liver) में 'प्रोथ्रॉम्बिन' (Prothrombin) और 'फाइब्रिनोजेन' (Fibrinogen) जैसे रक्त स्कंदन कारकों के संश्लेषण के लिए विटामिन K अनिवार्य सह-कारक (Cofactor) के रूप में कार्य करता है।\n2. रक्त वाहिकाओं के भीतर सामान्य परिसंचरण के दौरान रक्त को जमने से रोकने वाला प्राकृतिक प्रतिस्कंदक (Anticoagulant) 'हेपरिन' (Heparin) है, जो बेसोफिल्स और मास्ट कोशिकाओं द्वारा स्रावित होता है।\n3. 'इम्यूनोग्लोबुलिन G' (IgG) एकमात्र एंटीबॉडी वर्ग है जो गर्भावस्था के दौरान प्लेसेंटा (Placenta) को पार कर भ्रूण को निष्क्रिय प्रतिरक्षा प्रदान कर सकता है।\n4. 'फाइब्रिनोजेन' रक्त प्लाज्मा में उपस्थित एक अघुलनशील तंतुमय प्रोटीन है जो एंजाइम 'रेنين' की क्रिया से घुलनशील फाइब्रिन में परिवर्तित होता है।\n\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+    en: "Consider the following statements regarding human blood coagulation and the immune system:\n1. Vitamin K acts as an essential cofactor in the liver for synthesizing clotting factors such as Prothrombin and Fibrinogen.\n2. 'Heparin', a natural anticoagulant secreted by basophils and mast cells, prevents blood from clotting inside intact blood vessels.\n3. 'Immunoglobulin G' (IgG) is the only antibody class capable of crossing the placenta during pregnancy to confer passive immunity to the fetus.\n4. 'Fibrinogen' is an insoluble fibrous protein in blood plasma that is converted into soluble fibrin by the action of the enzyme 'Renin'.\n\nWhich of the statements given above are correct?",
+    options: [
+      "केवल 1, 2 और 3 / 1, 2 and 3 only",
+      "केवल 1 और 4 / 1 and 4 only",
+      "केवल 2, 3 और 4 / 2, 3 and 4 only",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2 और 3 पूर्णतः सही हैं। कथन 4 असत्य है क्योंकि फाइब्रिनोजेन एक 'घुलनशील' (Soluble) प्लाज्मा प्रोटीन है, जिसे एंजाइम 'थ्रॉम्बिन' (Thrombin) द्वारा 'अघुलनशील' (Insoluble) फाइब्रिन जाल में परिवर्तित किया जाता है।"
+  },
+
+  // Q18: Match the Following (Unit 1 - Current Affairs: Global & National Events 2026)
+  {
+    id: 18,
+    unit: "Unit 1: Current Affairs (National & International 2026)",
+    type: "Match",
+    hi: "वर्ष 2026 की प्रमुख घटनाओं एवं तथ्यों (सूची-I) को उनके संबंधित विवरण (सूची-II) से सुमेलित कीजिए:",
+    en: "Match the major events and facts of 2026 (List-I) with their corresponding details (List-II):",
+    list1Header: "सूची-I (2026 घटना/तथ्य)",
+    list2Header: "सूची-II (संबंधित विवरण)",
+    rows: [
+      ["A. इसरो अचीवमेंट्स रिपोर्ट (मार्च 2026)", "1. सेमीक्रायोजेनिक इंजन (PHTA) का संशोधित उप-प्रणाली हॉट टेस्ट"],
+      ["B. कुलसेकरपट्टिनम (तमिलनाडु)", "2. SSLV लॉन्च कॉम्प्लेक्स (SLC) हेतु समर्पित प्रक्षेपण स्थल"],
+      ["C. यूपी रोजगार मिशन 2026", "3. 10 लाख युवाओं को घरेलू एवं विदेशी रोजगार अवसर उपलब्ध कराना"],
+      ["D. यूपी बजट 2026-27 गन्ना मूल्य वृद्धि", "4. गन्ना मूल्य में ₹30 प्रति क्विंटल की वृद्धि की घोषणा"]
+    ],
+    options: [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-3, C-2, D-4",
+      "A-4, B-2, C-3, D-1"
+    ],
+    ans: 0,
+    exp: "सही मिलान: इसरो ने जनवरी 2026 में सेमीक्रायोजेनिक इंजन PHTA का सफल हॉट टेस्ट किया; तमिलनाडु के तूतीकोरिन जिले के कुलसेकरपट्टिनम में SSLV लॉन्च कॉम्प्लेक्स स्थापित हो रहा है; यूपी रोजगार मिशन का लक्ष्य 10 लाख युवाओं को रोजगार देना है; तथा यूपी बजट 2026-27 में गन्ना मूल्य में ₹30/क्विंटल वृद्धि दर्ज की गई।"
+  },
+
+  // Q19: 5-Statement (Unit 2 - Geography of India: Rivers, Passes & Soils)
+  {
+    id: 19,
+    unit: "Unit 2: Physical & Indian Geography",
+    type: "5-Statement",
+    hi: "भारत के भौतिक भूगोल एवं अपवाह तंत्र के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'पालघाट दर्रा' (Palghat Gap) नीलगिरि पहाड़ियों और अन्नामलाई पहाड़ियों के मध्य स्थित है, जो केरल को तमिलनाडु से जोड़ता है।\n2. प्रायद्वीपीय भारत की नदियों में नर्मदा और ताप्ती भ्रंश घाटियों (Rift Valleys) से होकर बहती हैं और ज्वारनदमुख (Estuary) का निर्माण करती हैं।\n3. 'रेगुर मृदा' (काली कपास मृदा) में स्व-जुताई (Self-ploughing) का गुण पाया जाता है क्योंकि शुष्क मौसम में इसमें गहरी दरारें पड़ जाती हैं और गीली होने पर यह चिपचिपी हो जाती है।\n4. 'दस डिग्री चैनल' (Ten Degree Channel) लघु अंडमान (Little Andaman) को कार निकोबार (Car Nicobar) से पृथक करता है।\n5. ब्रह्मपुत्र नदी तिब्बत में 'सांगपो' के नाम से जानी जाती है और अरुणाचल प्रदेश में प्रवेश करने पर इसका नाम 'लोहित' हो जाता है।\n\nउपर्युक्त में से कितने कथन सही हैं?",
+    en: "Consider the following statements regarding the physical geography and drainage system of India:\n1. The 'Palghat Gap' lies between the Nilgiri Hills and the Anaimalai Hills, connecting Kerala with Tamil Nadu.\n2. Among peninsular rivers, the Narmada and Tapi flow through rift valleys and form estuaries.\n3. 'Regur Soil' (Black Cotton Soil) exhibits 'self-ploughing' characteristics as it develops deep cracks in dry weather and becomes sticky when wet.\n4. The 'Ten Degree Channel' separates Little Andaman from Car Nicobar.\n5. The Brahmaputra river is known as 'Tsangpo' in Tibet and is called 'Lohit' immediately upon entering Arunachal Pradesh.\n\nHow many of the statements given above are correct?",
+    options: [
+      "केवल चार कथन / Only four statements",
+      "केवल तीन कथन / Only three statements",
+      "सभी पाँचों कथन / All five statements",
+      "केवल दो कथन / Only two statements"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2, 3 और 4 पूर्णतः सत्य हैं। कथन 5 असत्य है क्योंकि ब्रह्मपुत्र नदी नामचा बरवा के निकट यू-टर्न लेकर अरुणाचल प्रदेश में प्रवेश करती है तो इसे 'सियांग' (Siang) और फिर 'दिहांग' (Dihang) कहा जाता है; लोहित इसकी सहायक नदी है।"
+  },
+
+  // Q20: Match the Following (Unit 3 - ICT & Educational Initiatives)
+  {
+    id: 20,
+    unit: "Unit 3: ICT & Educational Technology",
+    type: "Match",
+    hi: "डिजिटल शिक्षा एवं ई-गवर्नेंस की प्रमुख पहलों (सूची-I) को उनके संबंधित पोर्टल/विशेषता (सूची-II) से सुमेलित कीजिए:",
+    en: "Match the major initiatives of digital education and e-governance (List-I) with their respective portals/features (List-II):",
+    list1Header: "सूची-I (डिजिटल पहल / Initiative)",
+    list2Header: "सूची-II (विशेषता / Feature)",
+    rows: [
+      ["A. स्वयं प्रभा (SWAYAM PRABHA)", "1. उच्च शिक्षा में शोध प्रबंधों (Theses) का डिजिटल भंडार (INFLIBNET)"],
+      ["B. शोधगंगा (Shodhganga)", "2. GSAT-15 उपग्रह के माध्यम से 24×7 उच्च गुणवत्ता वाले शैक्षिक DTH चैनलों का समूह"],
+      ["C. समर्थ (SAMARTH)", "3. भारत का स्वदेशी जीपीएस / क्षेत्रीय नौवहन उपग्रह प्रणाली (NavIC)"],
+      ["D. नाविक (NavIC / IRNSS)", "4. उच्च शिक्षण संस्थानों के प्रशासन व प्रबंधन हेतु ओपन-सोर्स ई-गवर्नेंस सूट"]
+    ],
+    options: [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    ans: 0,
+    exp: "सही मिलान: SWAYAM PRABHA — 24×7 शैक्षिक DTH चैनल; Shodhganga — INFLIBNET द्वारा संचालित भारतीय शोध प्रबंध भंडार; SAMARTH — विश्वविद्यालयों व उच्च शिक्षण संस्थानों का ERP/ई-गवर्नेंस प्लेटफॉर्म; NavIC — इसरो की क्षेत्रीय नेविगेशन प्रणाली।"
+  },
+
+  // Q21: 4-Statement (Unit 1 - Current Affairs: Padma Shri 2026 & UP Awardees)
+  {
+    id: 21,
+    unit: "Unit 1: Current Affairs (Awards & UP Personalities)",
+    type: "4-Statement",
+    hi: "पद्म पुरस्कार 2026 में उत्तर प्रदेश के विजेताओं एवं अन्य प्रमुख तथ्यों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. उत्तर प्रदेश के रघुपत सिंह (मरणोपरांत) को कृषि (Others - Agriculture) के क्षेत्र में योगदान हेतु पद्म श्री 2026 से सम्मानित किया गया।\n2. उत्तर प्रदेश की डॉ. एन. राजम को कला (वायलिन वादन) के क्षेत्र में पद्म विभूषण 2026 प्रदान किया गया।\n3. पद्म पुरस्कार 2026 में कुल 13 व्यक्तियों को पद्म भूषण और 113 व्यक्तियों को पद्म श्री सम्मान प्रदान किया गया।\n4. पद्म भूषण 2026 विजेताओं में भारतीय क्रिकेटर रोहित शर्मा का नाम भी शामिल था।\n\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+    en: "Consider the following statements regarding Uttar Pradesh recipients and key facts of the Padma Awards 2026:\n1. Raghupat Singh (Posthumous) from Uttar Pradesh was honoured with the Padma Shri 2026 for his contribution in the field of Agriculture.\n2. Dr. N. Rajam from Uttar Pradesh was conferred the Padma Vibhushan 2026 in the field of Art (Violin).\n3. In the Padma Awards 2026, a total of 13 individuals received the Padma Bhushan and 113 received the Padma Shri.\n4. Indian cricketer Rohit Sharma was also among the Padma Bhushan 2026 recipients.\n\nWhich of the statements given above are correct?",
+    options: [
+      "केवल 1, 2 और 3 / 1, 2 and 3 only",
+      "केवल 1 और 4 / 1 and 4 only",
+      "केवल 2 और 3 / 2 and 3 only",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2 और 3 पूर्णतः सत्य हैं। कथन 4 असत्य है क्योंकि क्रिकेटर रोहित शर्मा को पद्म श्री 2026 से सम्मानित किया गया था, न कि पद्म भूषण से (पद्म भूषण 2026 में खेल श्रेणी से विजय अमृतराज शामिल थे)।"
+  },
+
+  // Q22: One-Liner (Unit 2 - Indian Polity: Constitutional Amendments & Bodies)
+  {
+    id: 22,
+    unit: "Unit 2: Indian Polity & Constitution",
+    type: "One-Liner",
+    hi: "भारतीय संविधान के किस अनुच्छेद के अंतर्गत भारत के नियंत्रक एवं महालेखापरीक्षक (CAG) द्वारा प्रस्तुत संघ के लेखाओं संबंधी प्रतिवेदनों को राष्ट्रपति संसद के प्रत्येक सदन के समक्ष रखवाता है?",
+    en: "Under which Article of the Indian Constitution does the President cause the reports of the Comptroller and Auditor General of India (CAG) relating to the accounts of the Union to be laid before each House of Parliament?",
+    options: [
+      "अनुच्छेद 151 / Article 151",
+      "अनुच्छेद 148 / Article 148",
+      "अनुच्छेद 149 / Article 149",
+      "अनुच्छेद 150 / Article 150"
+    ],
+    ans: 0,
+    exp: "अनुच्छेद 148 में CAG की नियुक्ति व पदावधि, अनुच्छेद 149 में कर्तव्य और शक्तियाँ, अनुच्छेद 150 में संघ और राज्यों के लेखाओं का प्रारूप, तथा अनुच्छेद 151 में संपरीक्षा प्रतिवेदन (Audit Reports) को संसद/विधानमंडल के पटल पर रखे जाने का प्रावधान है।"
+  },
+
+  // Q23: 4-Statement (Unit 1 - Current Affairs: UP Budget 2026-27 Social & Women Welfare)
+  {
+    id: 23,
+    unit: "Unit 1: Current Affairs (UP Governance & Welfare)",
+    type: "4-Statement",
+    hi: "उत्तर प्रदेश बजट 2026-27 में घोषित सामाजिक कल्याण एवं युवा सशक्तिकरण योजनाओं के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. स्कूल जाने वाली छात्राओं और कामकाजी महिलाओं की गतिशीलता बढ़ाने के लिए एक समर्पित स्कूटर योजना हेतु ₹400 करोड़ का आवंटन किया गया है।\n2. मुख्यमंत्री युवा उद्यमी विकास अभियान (CM Youth Entrepreneur Scheme) के अंतर्गत युवा उद्यमियों को ₹5 लाख तक का ब्याज-मुक्त ऋण उपलब्ध कराया जा रहा है।\n3. गरीब परिवारों की बेटियों के विवाह हेतु सहायता के लिए ₹150 करोड़ का प्रावधान किया गया है।\n4. राज्य में प्रति व्यक्ति आय (Per Capita Income) 2016-17 के ₹54,564 से बढ़कर वर्ष 2025-26 में लगभग ₹1,20,000 तक पहुँचने का अनुमान है।\n\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+    en: "Consider the following statements regarding social welfare and youth empowerment schemes in the Uttar Pradesh Budget 2026-27:\n1. An allocation of ₹400 crore has been made for a dedicated scooter scheme for school-going girls and working women to enhance mobility.\n2. Under the CM Youth Entrepreneur Scheme, interest-free loans up to ₹5 lakh are provided to young entrepreneurs.\n3. A provision of ₹150 crore has been earmarked for marriage assistance to daughters of poor families.\n4. The state's Per Capita Income is estimated to have risen from ₹54,564 in 2016-17 to approximately ₹1,20,000 in 2025-26.\n\nWhich of the statements given above are correct?",
+    options: [
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4",
+      "केवल 1, 2 और 3 / 1, 2 and 3 only",
+      "केवल 2 और 4 / 2 and 4 only",
+      "केवल 1 और 3 / 1 and 3 only"
+    ],
+    ans: 0,
+    exp: "सभी चारों कथन पूर्णतः सत्य हैं और उत्तर प्रदेश बजट 2026-27 के आधिकारिक दस्तावेजों पर आधारित हैं।"
+  },
+
+  // Q24: Match the Following (Unit 3 - General Science: Diseases & Pathogens)
+  {
+    id: 24,
+    unit: "Unit 3: General Science & Human Health",
+    type: "Match",
+    hi: "मानव रोगों (सूची-I) को उनके कारक रोगजनकों एवं रोगवाहकों (सूची-II) से सुमेलित कीजिए:",
+    en: "Match the human diseases (List-I) with their causative pathogens and vectors (List-II):",
+    list1Header: "सूची-I (रोग / Disease)",
+    list2Header: "सूची-II (रोगजनक एवं वाहक / Pathogen & Vector)",
+    rows: [
+      ["A. काला-अज़ार (Kala-azar)", "1. ट्रिपेनोसोमा ब्रूसी — सी-सी मक्खी (Tsetse fly)"],
+      ["B. निद्रा रोग (African Sleeping Sickness)", "2. लीशमैनिया डोनोवानी — बालू मक्खी (Sandfly)"],
+      ["C. हाथीपाँव (Lymphatic Filariasis)", "3. यर्सिनिया पेस्टिस — पिस्सू (Rat flea)"],
+      ["D. ब्यूबोनिक प्लेग (Bubonic Plague)", "4. वुचेरेरिया बैनक्रॉफ्टी — क्यूलेक्स मच्छर (Culex mosquito)"]
+    ],
+    options: [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-1, C-2, D-3"
+    ],
+    ans: 0,
+    exp: "सही मिलान: काला-अज़ार — प्रोटोजोआ Leishmania donovani (वाहक: Phlebotomus सैंडफ्लाई); निद्रा रोग — Trypanosoma (वाहक: Glossina/Tsetse मक्खी); फाइलेरिया — कृमि Wuchereria bancrofti (वाहक: मादा क्यूलेक्स); प्लेग — जीवाणु Yersinia pestis।"
+  },
+
+  // Q25: 5-Statement (Unit 2 - Modern Indian History: Governor-Generals & Acts)
+  {
+    id: 25,
+    unit: "Unit 2: Indian History & National Movement",
+    type: "5-Statement",
+    hi: "ब्रिटिश भारत में संवैधानिक विकास एवं शैक्षिक नीतियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. चार्टर अधिनियम, 1813 ने भारत में कंपनी के व्यापारिक एकाधिकार को समाप्त किया (चाय और चीन के साथ व्यापार को छोड़कर) तथा भारतीयों की शिक्षा के लिए प्रतिवर्ष ₹1 लाख खर्च करने का प्रावधान किया।\n2. चार्ल्स वुड के डिस्पैच (Wood's Despatch, 1854) को 'भारत में अंग्रेजी शिक्षा का मैग्ना कार्टा' कहा जाता है, जिसकी सिफारिश पर 1857 में कलकत्ता, बंबई और मद्रास विश्वविद्यालयों की स्थापना हुई।\n3. हंटर शिक्षा आयोग (1882) की नियुक्ति लॉर्ड रिपन द्वारा मुख्यतः प्राथमिक और माध्यमिक शिक्षा की प्रगति की समीक्षा के लिए की गई थी।\n4. सैडलर आयोग (1917-19) ने सुझाव दिया कि विश्वविद्यालय में प्रवेश हाईस्कूल परीक्षा के बजाय इंटरमीडिएट परीक्षा के बाद होना चाहिए।\n5. वर्धा शिक्षा योजना (बुनियादी तालीम, 1937) का प्रारूप डॉ. जाकिर हुसैन की अध्यक्षता वाली समिति द्वारा तैयार किया गया था।\n\nउपर्युक्त में से कितने कथन सही हैं?",
+    en: "Consider the following statements regarding constitutional development and educational policies in British India:\n1. The Charter Act of 1813 ended the Company's trade monopoly in India (except trade in tea and with China) and provided for an annual sum of ₹1 lakh for the education of Indians.\n2. Charles Wood's Despatch (1854) is termed the 'Magna Carta of English Education in India', leading to the establishment of Universities at Calcutta, Bombay, and Madras in 1857.\n3. The Hunter Education Commission (1882) was appointed by Lord Ripon primarily to review the progress of primary and secondary education.\n4. The Sadler Commission (1917–19) recommended that admission to universities should take place after the Intermediate examination rather than the Matriculation examination.\n5. The Wardha Scheme of Basic Education (1937) was formulated by a committee headed by Dr. Zakir Husain.\n\nHow many of the statements given above are correct?",
+    options: [
+      "सभी पाँचों कथन / All five statements",
+      "केवल चार कथन / Only four statements",
+      "केवल तीन कथन / Only three statements",
+      "केवल दो कथन / Only two statements"
+    ],
+    ans: 0,
+    exp: "सभी पाँचों कथन ऐतिहासिक रूप से पूर्णतः सत्य हैं। यह प्रश्न UP TGT के शैक्षिक एवं ऐतिहासिक पाठ्यक्रम के सबसे महत्वपूर्ण तथ्यों को समेटे हुए है।"
+  },
+
+  // Q26: Match the Following (Unit 1 - Current Affairs: Nobel Prize 2026 Institutions & Countries)
+  {
+    id: 26,
+    unit: "Unit 1: Current Affairs (International Personalities 2026)",
+    type: "Match",
+    hi: "नोबेल पुरस्कार 2026 के विजेताओं (सूची-I) को उनके संबद्ध देश/संस्थान (सूची-II) से सुमेलित कीजिए:",
+    en: "Match the 2026 Nobel Prize laureates (List-I) with their affiliated country/institution (List-II):",
+    list1Header: "सूची-I (नोबेल 2026 विजेता)",
+    list2Header: "सूची-II (देश / संस्थान)",
+    rows: [
+      ["A. फ्रांसिस हाल्ज़ेन (भौतिकी)", "1. वुर्जबर्ग विश्वविद्यालय (University of Würzburg, जर्मनी)"],
+      ["B. जॉर्ज नागेल (चिकित्सा)", "2. विस्कॉन्सिन-मैडिसन विश्वविद्यालय (USA)"],
+      ["C. केंसो सोई (रसायन विज्ञान)", "3. कोलंबिया विश्वविद्यालय (USA)"],
+      ["D. माइकल वुडफोर्ड (अर्थशास्त्र)", "4. जापान (असममित संश्लेषण शोधकर्ता)"]
+    ],
+    options: [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    ans: 0,
+    exp: "सही मिलान (नोबेल 2026): फ्रांसिस हाल्ज़ेन — यूनिवर्सिटी ऑफ विस्कॉन्सिन-मैडिसन; जॉर्ज नागेल — यूनिवर्सिटी ऑफ वुर्जबर्ग; केंसो सोई — जापान; माइकल वुडफोर्ड — कोलंबिया यूनिवर्सिटी।"
+  },
+
+  // Q27: 4-Statement (Unit 3 - ICT: Operating Systems, Malware & Networking)
+  {
+    id: 27,
+    unit: "Unit 3: ICT & Computer Science",
+    type: "4-Statement",
+    hi: "कंप्यूटर प्रणाली एवं साइबर सुरक्षा के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. 'रैंसमवेयर' (Ransomware) एक प्रकार का दुर्भावनापूर्ण सॉफ्टवेयर है जो पीड़ित के डेटा को एन्क्रिप्ट (Encrypt) कर देता है और डिक्रिप्शन कुंजी के बदले फिरौती की मांग करता है।\n2. OSI मॉडल की 'ट्रांसपोर्ट लेयर' (Transport Layer - Layer 4) पर TCP और UDP प्रोटोकॉल कार्य करते हैं।\n3. 'ओपन-सोर्स सॉफ्टवेयर' (Open-Source Software) जैसे Linux या LibreOffice का सोर्स कोड सार्वजनिक रूप से उपलब्ध होता है, जिसे उपयोगकर्ता देख, संशोधित और वितरित कर सकते हैं।\n4. MAC (Media Access Control) पता 32-बिट का होता है और इसे राउटर द्वारा गतिशील रूप से (Dynamically) आवंटित किया जाता है।\n\nउपर्युक्त कथनों में से कौन-से सही हैं?",
+    en: "Consider the following statements regarding computer systems and cybersecurity:\n1. 'Ransomware' is a type of malware that encrypts a victim's data and demands a ransom payment in exchange for the decryption key.\n2. TCP and UDP protocols operate at the 'Transport Layer' (Layer 4) of the OSI model.\n3. 'Open-Source Software' such as Linux or LibreOffice makes its source code publicly available for users to inspect, modify, and distribute.\n4. A MAC (Media Access Control) address is 32 bits long and is dynamically assigned by a router.\n\nWhich of the statements given above are correct?",
+    options: [
+      "केवल 1, 2 और 3 / 1, 2 and 3 only",
+      "केवल 1 और 4 / 1 and 4 only",
+      "केवल 2 और 3 / 2 and 3 only",
+      "1, 2, 3 और 4 सभी / All 1, 2, 3 and 4"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2 और 3 सही हैं। कथन 4 असत्य है क्योंकि MAC पता 48-बिट (6 बाइट) का होता है और यह नेटवर्क इंटरफ़ेस कार्ड (NIC) के निर्माता द्वारा स्थायी रूप से हार्डवेयर में अंकित (Burned-in) किया जाता है (IPv4 पता 32-बिट का होता है जो DHCP द्वारा गतिशील रूप से दिया जा सकता है)।"
+  },
+
+  // Q28: One-Liner (Unit 1 - Current Affairs: ISRO Space Economy & Policy 2026)
+  {
+    id: 28,
+    unit: "Unit 1: Current Affairs (Space & Economy 2026)",
+    type: "One-Liner",
+    hi: "मार्च 2026 में जारी इसरो (ISRO) की वार्षिक उपलब्धि रिपोर्ट के अनुसार, भारत के अंतरिक्ष प्रौद्योगिकी पारिस्थितिकी तंत्र को बढ़ावा देने के लिए केंद्र सरकार द्वारा कितने करोड़ रुपये का समर्पित 'वेंचर कैपिटल फंड' (Venture Capital Fund) स्थापित किया गया है?",
+    en: "According to ISRO's annual achievements report released in March 2026, a dedicated 'Venture Capital Fund' of how many crore rupees has been established by the Central Government to boost India's space technology ecosystem?",
+    options: [
+      "₹1,000 करोड़ / ₹1,000 crore",
+      "₹2,500 करोड़ / ₹2,500 crore",
+      "₹500 करोड़ / ₹500 crore",
+      "₹5,000 करोड़ / ₹5,000 crore"
+    ],
+    ans: 0,
+    exp: "इसरो की 2025-26 उपलब्धि रिपोर्ट (31 मार्च 2026) के अनुसार, भारत में 400 से अधिक स्पेस स्टार्ट-अप्स कार्यरत हैं और अंतरिक्ष अर्थव्यवस्था के तीव्र विकास के लिए ₹1,000 करोड़ का वेंचर कैपिटल फंड स्थापित किया गया है।"
+  },
+
+  // Q29: Match the Following (Unit 2 - Geography: Biosphere Reserves & Protected Areas)
+  {
+    id: 29,
+    unit: "Unit 2: Geography & Environment of India",
+    type: "Match",
+    hi: "भारत के प्रमुख जैवमंडल आरक्षित क्षेत्रों (Biosphere Reserves - सूची-I) को उनकी भौगोलिक अवस्थिति एवं यूनेस्को (MAB) स्थिति (सूची-II) से सुमेलित कीजिए:",
+    en: "Match the major Biosphere Reserves of India (List-I) with their geographical locations and UNESCO (MAB) status (List-II):",
+    list1Header: "सूची-I (जैवमंडल आरक्षित क्षेत्र)",
+    list2Header: "सूची-II (अवस्थिति / विशेषता)",
+    rows: [
+      ["A. नोकरेक (Nokrek)", "1. ओडिशा — मयूरभंज जिला (यूनेस्को MAB सूची में शामिल)"],
+      ["B. सिमलीपाल (Similipal)", "2. मेघालय — गारो पहाड़ियों का सर्वोच्च शिखर क्षेत्र"],
+      ["C. अगस्त्यमलाई (Agasthyamalai)", "3. मध्य प्रदेश एवं छत्तीसगढ़ — मैकाल पहाड़ियाँ"],
+      ["D. अचानकमार-अमरकंटक", "4. केरल एवं तमिलनाडु — पश्चिमी घाट का दक्षिणी छोर"]
+    ],
+    options: [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    ans: 0,
+    exp: "सही मिलान: नोकरेक — मेघालय (गारो हिल्स); सिमलीपाल — ओडिशा; अगस्त्यमलाई — केरल-तमिलनाडु सीमा; अचानकमार-अमरकंटक — मध्य प्रदेश-छत्तीसगढ़ सीमा। ये चारों यूनेस्को के मैन एंड बायोस्फीयर (MAB) कार्यक्रम में शामिल हैं।"
+  },
+
+  // Q30: 5-Statement (Unit 2 - Indian Polity: Parliament & Federal Structure)
+  {
+    id: 30,
+    unit: "Unit 2: Indian Polity & Parliamentary System",
+    type: "5-Statement",
+    hi: "भारतीय संसद की विधायी प्रक्रिया एवं संवैधानिक प्रावधानों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अनुच्छेद 108 के अंतर्गत दोनों सदनों की संयुक्त बैठक (Joint Sitting) केवल साधारण विधेयकों (Ordinary Bills) और वित्त विधेयकों (Financial Bills) के संबंध में आहूत की जा सकती है, धन विधेयक (Money Bill) या संविधान संशोधन विधेयक के संबंध में नहीं।\n2. यदि लोकसभा का अध्यक्ष (Speaker) और उपाध्यक्ष (Deputy Speaker) दोनों अनुपस्थित हों, तो संयुक्त बैठक की अध्यक्षता राज्यसभा का उपसभापति (Deputy Chairman) करता है।\n3. अनुच्छेद 110 के तहत कोई विधेयक 'धन विधेयक' है या नहीं, इस पर लोकसभा अध्यक्ष का विनिश्चय अंतिम होता है।\n4. राज्यसभा किसी धन विधेयक को अधिकतम 14 दिनों तक रोक सकती है और उसमें संशोधन की केवल सिफारिश कर सकती है, जिसे मानने के लिए लोकसभा बाध्य नहीं है।\n5. अनुच्छेद 368 के अंतर्गत संविधान संशोधन विधेयक को केवल लोकसभा में ही पुरःस्थापित (Introduce) किया जा सकता है, राज्यसभा में नहीं।\n\nउपर्युक्त में से कितने कथन सही हैं?",
+    en: "Consider the following statements regarding the legislative procedure and constitutional provisions of the Indian Parliament:\n1. Under Article 108, a joint sitting of both Houses can be summoned only for Ordinary Bills and Financial Bills, not for Money Bills or Constitutional Amendment Bills.\n2. If both the Speaker and Deputy Speaker of the Lok Sabha are absent, the Deputy Chairman of the Rajya Sabha presides over the joint sitting.\n3. Under Article 110, the decision of the Speaker of the Lok Sabha on whether a bill is a Money Bill is final.\n4. The Rajya Sabha can detain a Money Bill for a maximum of 14 days and can only recommend amendments, which the Lok Sabha is not bound to accept.\n5. Under Article 368, a Constitutional Amendment Bill can be introduced only in the Lok Sabha and not in the Rajya Sabha.\n\nHow many of the statements given above are correct?",
+    options: [
+      "केवल चार कथन / Only four statements",
+      "केवल तीन कथन / Only three statements",
+      "सभी पाँचों कथन / All five statements",
+      "केवल दो कथन / Only two statements"
+    ],
+    ans: 0,
+    exp: "कथन 1, 2, 3 और 4 पूर्णतः सत्य हैं। कथन 5 असत्य है क्योंकि अनुच्छेद 368 के अंतर्गत संविधान संशोधन विधेयक संसद के किसी भी सदन (लोकसभा अथवा राज्यसभा) में पुरःस्थापित किया जा सकता है (राज्य विधानसभाओं में नहीं)।"
+  }
+];
+
+let currentIdx = 0;
+let userAnswers = new Array(questions.length).fill(null);
+let visited = new Array(questions.length).fill(false);
+let markedForReview = new Array(questions.length).fill(false);
+let timeLeft = 30 * 60; // 30 minutes in seconds
+let timerInterval = null;
+let candidateName = "";
+
+function startTest() {
+  const input = document.getElementById("candidateName").value.trim();
+  if (!input) {
+    alert("कृपया परीक्षा प्रारंभ करने से पहले अपना पूरा नाम दर्ज करें / Please enter your full name first.");
+    return;
+  }
+  candidateName = input;
+  document.getElementById("displayCandidateName").textContent = candidateName;
+  document.getElementById("startScreen").classList.add("hidden");
+  document.getElementById("examScreen").classList.remove("hidden");
+
+  buildPalette();
+  loadQuestion(0);
+  startTimer();
+}
+
+function startTimer() {
+  timerInterval = setInterval(() => {
+    timeLeft--;
+    const mins = Math.floor(timeLeft / 60);
+    const secs = timeLeft % 60;
+    document.getElementById("timerDisplay").textContent =
+      `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    if (timeLeft <= 0) {
+      clearInterval(timerInterval);
+      alert("समय समाप्त! आपका परीक्षण स्वतः सबमिट हो रहा है। / Time is up! Submitting your test.");
+      submitTest();
+    }
+  }, 1000);
+}
+
+function buildPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  questions.forEach((q, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "p-btn";
+    btn.id = `pbtn-${idx}`;
+    btn.textContent = idx + 1;
+    btn.onclick = () => loadQuestion(idx);
+    grid.appendChild(btn);
+  });
+}
+
+function updatePalette() {
+  questions.forEach((_, idx) => {
+    const btn = document.getElementById(`pbtn-${idx}`);
+    btn.className = "p-btn";
+    if (idx === currentIdx) btn.classList.add("current");
+    if (markedForReview[idx]) {
+      btn.classList.add("marked");
+    } else if (userAnswers[idx] !== null) {
+      btn.classList.add("answered");
+    } else if (visited[idx]) {
+      btn.classList.add("not-answered");
+    }
+  });
+}
+
+function loadQuestion(idx) {
+  currentIdx = idx;
+  visited[idx] = true;
+  const q = questions[idx];
+
+  document.getElementById("qNumberBadge").textContent = `प्रश्न / Question ${idx + 1} / ${questions.length}`;
+  document.getElementById("qTopicTag").textContent = `${q.unit} • [${q.type}]`;
+
+  let html = `<div class="q-text-hi">${q.hi}</div><div class="q-text-en">${q.en}</div>`;
+
+  if (q.type === "Match") {
+    html += `<table class="match-table"><thead><tr><th>${q.list1Header}</th><th>${q.list2Header}</th></tr></thead><tbody>`;
+    q.rows.forEach(r => {
+      html += `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td></tr>`;
+    });
+    html += `</tbody></table>`;
+  }
+
+  document.getElementById("qContentArea").innerHTML = html;
+
+  const optContainer = document.getElementById("optionsContainer");
+  optContainer.innerHTML = "";
+  const labels = ["A", "B", "C", "D"];
+
+  q.options.forEach((optText, oIdx) => {
+    const lbl = document.createElement("label");
+    lbl.className = "opt-label" + (userAnswers[idx] === oIdx ? " selected" : "");
+    lbl.innerHTML = `
+      <input type="radio" name="qopt" value="${oIdx}" ${userAnswers[idx] === oIdx ? "checked" : ""}>
+      <span><strong>(${labels[oIdx]})</strong> ${optText}</span>
+    `;
+    lbl.onclick = () => {
+      userAnswers[idx] = oIdx;
+      loadQuestion(idx);
+    };
+    optContainer.appendChild(lbl);
+  });
+
+  updatePalette();
+}
+
+function nextQuestion() {
+  if (currentIdx < questions.length - 1) {
+    loadQuestion(currentIdx + 1);
+  } else {
+    updatePalette();
+  }
+}
+
+function prevQuestion() {
+  if (currentIdx > 0) {
+    loadQuestion(currentIdx - 1);
+  }
+}
+
+function clearResponse() {
+  userAnswers[currentIdx] = null;
+  markedForReview[currentIdx] = false;
+  loadQuestion(currentIdx);
+}
+
+function toggleReview() {
+  markedForReview[currentIdx] = !markedForReview[currentIdx];
+  updatePalette();
+}
+
+function confirmSubmit() {
+  const answeredCount = userAnswers.filter(a => a !== null).length;
+  if (confirm(`आपने 30 में से ${answeredCount} प्रश्नों के उत्तर दिए हैं। क्या आप वाकई सबमिट करना चाहते हैं?\nYou answered ${answeredCount} out of 30 questions. Submit test?`)) {
+    submitTest();
+  }
+}
+
+// Piecewise Linear Expected Percentile Formula:
+// Score 90 (30 Qs) -> 100.00%ile
+// Score 58          -> 50.00%ile
+// Score <= 0        -> 0.00%ile
+function calculateExpectedPercentile(score) {
+  if (score <= 0) return "0.00";
+  if (score >= 90) return "100.00";
+  let pct = 0;
+  if (score <= 58) {
+    pct = (score / 58) * 50;
+  } else {
+    pct = 50 + ((score - 58) / (90 - 58)) * 50;
+  }
+  return pct.toFixed(2);
+}
+
+function submitTest() {
+  clearInterval(timerInterval);
+  document.getElementById("examScreen").classList.add("hidden");
+  document.getElementById("resultScreen").classList.remove("hidden");
+
+  let correct = 0, wrong = 0, skipped = 0;
+  questions.forEach((q, idx) => {
+    if (userAnswers[idx] === null) {
+      skipped++;
+    } else if (userAnswers[idx] === q.ans) {
+      correct++;
+    } else {
+      wrong++;
+    }
+  });
+
+  const totalScore = (correct * 3) - (wrong * 1);
+  const attempted = correct + wrong;
+  const accuracy = attempted > 0 ? ((correct / attempted) * 100).toFixed(2) : "0.00";
+  const expectedPercentile = calculateExpectedPercentile(totalScore);
+
+  const now = new Date();
+  document.getElementById("resName").textContent = candidateName;
+  document.getElementById("resDate").textContent = now.toLocaleDateString('hi-IN', {
+    day: '2-digit', month: 'short', year: 'numeric'
+  });
+
+  document.getElementById("resScore").textContent = `${totalScore} / 90`;
+  document.getElementById("resPercentile").textContent = `${expectedPercentile}%ile`;
+  document.getElementById("resCorrect").textContent = correct;
+  document.getElementById("resWrong").textContent = wrong;
+  document.getElementById("resSkipped").textContent = skipped;
+  document.getElementById("resAccuracy").textContent = `${accuracy}%`;
+
+  const revContainer = document.getElementById("reviewContainer");
+  revContainer.innerHTML = "";
+  const optLetters = ["A", "B", "C", "D"];
+
+  questions.forEach((q, idx) => {
+    const uAns = userAnswers[idx];
+    let statusClass = "skip-box";
+    let statusText = "अनुत्तरित (Skipped: 0)";
+    if (uAns !== null) {
+      if (uAns === q.ans) {
+        statusClass = "correct-box";
+        statusText = "सही (Correct: +3)";
+      } else {
+        statusClass = "wrong-box";
+        statusText = "गलत (Incorrect: -1)";
+      }
+    }
+
+    let matchHtml = "";
+    if (q.type === "Match") {
+      matchHtml = `<table class="match-table"><thead><tr><th>${q.list1Header}</th><th>${q.list2Header}</th></tr></thead><tbody>` +
+        q.rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("") +
+        `</tbody></table>`;
+    }
+
+    const userChoiceText = uAns !== null ? `(${optLetters[uAns]}) ${q.options[uAns]}` : "कोई विकल्प नहीं चुना गया / Not Attempted";
+    const correctChoiceText = `(${optLetters[q.ans]}) ${q.options[q.ans]}`;
+
+    const itemDiv = document.createElement("div");
+    itemDiv.className = `review-item ${statusClass}`;
+    itemDiv.innerHTML = `
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
+        <strong>Q.${idx + 1} [${q.unit}]</strong>
+        <span style="font-weight:700;">${statusText}</span>
+      </div>
+      <div style="font-weight:600; margin-bottom:4px; white-space:pre-line;">${q.hi}</div>
+      <div style="font-size:0.9rem; color:#475569; margin-bottom:8px; white-space:pre-line;">${q.en}</div>
+      ${matchHtml}
+      <div style="font-size:0.9rem; margin-top:6px;">
+        <div><strong>आपका उत्तर (Your Answer):</strong> ${userChoiceText}</div>
+        <div style="color:var(--green);"><strong>सही उत्तर (Correct Answer):</strong> ${correctChoiceText}</div>
+      </div>
+      <div class="exp-box"><strong>व्याख्या / Explanation:</strong> ${q.exp}</div>
+    `;
+    revContainer.appendChild(itemDiv);
+  });
+}
+</script>
+</body>
+</html>
